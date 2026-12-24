@@ -1,0 +1,14 @@
+.final-pet { bottom: 48px; }
+.final-pet.mt-walking { transition: transform 1.8s linear; }
+.mt-walking .mt-leg { transform-box: view-box; transform-origin: 74px 177px; animation: final-step .36s ease-in-out infinite alternate; }
+.mt-walking .mt-leg.right { transform-origin: 106px 177px; animation-direction: alternate-reverse; }
+@keyframes final-step { from { transform: rotate(-15deg); } to { transform: rotate(15deg); } }
+.final-uncle { position:absolute; bottom:100%; right:0; width:210px; padding:10px 25px 10px 10px; background:#fff9d9; color:#302b22; border:1px solid #8a8063; box-shadow:2px 3px 0 #0003; font:12px/1.4 Tahoma,sans-serif; text-align:left; }
+.final-uncle button { position:absolute; top:2px; right:3px; cursor:pointer; }
+.final-pet .mt-menu { z-index:2; }
+.final-pet .mt-menu label { display:block; font-size:12px; color:#e1d4f9; margin:6px 0; }
+@media(prefers-reduced-motion:reduce){.final-pet.mt-walking{transition:none}.mt-walking .mt-leg{animation:none}}
+
+.mt-seated .mt-standing-leg{display:none}.mt-seated .mt-dangle{transform-box:view-box;transform-origin:74px 184px;animation:director-dangle 1.8s ease-in-out infinite alternate}.mt-seated .mt-dangle.right{transform-origin:106px 184px;animation-delay:-.9s}@keyframes director-dangle{from{transform:rotate(-8deg)}to{transform:rotate(8deg)}}
+.final-uncle{animation:director-reveal .45s cubic-bezier(.2,.8,.2,1);max-width:70vw}.director-goodbye{text-align:center;color:#eee;animation:director-farewell 3.2s both}.director-goodbye p{margin:1em}.director-goodbye small{color:#a9cfa0}@keyframes director-reveal{from{opacity:0;translate:0 12px;scale:.85}to{opacity:1;translate:0 0;scale:1}}@keyframes director-farewell{0%{opacity:0;scale:.9}20%,75%{opacity:1;scale:1}100%{opacity:0;scale:1 .01}}.os-window{animation:director-reveal .35s both}@media(prefers-reduced-motion:reduce){.mt-seated .mt-dangle,.final-uncle,.director-goodbye,.os-window{animation:none!important}}
+

@@ -1,0 +1,4 @@
+const flows = [['Inspect','Diagnose','Patch','Test'],['DNA / Protein','CPU · GPU','Alignment'],['Document','Retrieve','Verify'],['Image','Features','Classify'],['Question','SQL','Validate']]
+export default function ProjectVisual({index}:{index:number}) {
+ return <div className={'project-visual visual-'+index} aria-hidden="true"><div className="visual-header"><span>● ● ●</span><span>TRISHA / LAB 0{index+1}</span></div><div className="visual-symbol">{['{ }','⌁','§','▥','⌘'][index]}</div><div className="visual-flow">{flows[index].map((step,i)=><span key={step}>{i>0 && <b>→</b>}{step}</span>)}</div></div>
+}
