@@ -133,3 +133,4 @@ An independent creative project inspired by nostalgic
 desktop interfaces. Not affiliated with Microsoft.
 
 </div>
+[![Launch Trisha OS](https://img.shields.io/badge/Launch-Trisha_OS-7851A9?style=for-the-badge)](https://trisha-universe-eight.vercel.app)
